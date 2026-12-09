@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Viivakoodinlukija",
+    "slug": "viikkotehtava5",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Salli kameran käyttö viivakoodien lukemiseen.",
+          "recordAudioAndroid": false
+        }
+      ]
+    ]
+  }
+}
